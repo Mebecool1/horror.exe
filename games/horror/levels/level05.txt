@@ -1,0 +1,25 @@
+horror-level 1
+size 2400 1080
+random_keys 1
+start 100 100
+door 900.0
+monster 1510.0 290.0
+monster 910.0 690.0
+monster 1990.0 930.0
+key 900 500
+key 910 510
+key 920 520
+key 930 530
+battery 300 120
+battery 1200 100
+battery 2250 300
+battery 1100 500
+battery 150 500
+battery 800 700
+battery 2250 700
+battery 1200 940
+battery 500 940
+wall 20 200 2140 30
+wall 240 400 2140 30
+wall 20 600 2140 30
+wall 240 800 2140 30

@@ -1,0 +1,15 @@
+[package]
+name = "horror"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+arboard = { version = "3.7.0", features = ["wayland-data-control"] }
+iroh = "1.6.0"
+postcard = { version = "1.2.0", features = ["use-std"] }
+renderscythe = { version = "0.1.0", path = "../../crates/renderscythe" }
+serde = { version = "1.0.229", features = ["derive"] }
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "sync", "time", "macros"] }
+
+[features]
+dev = []
